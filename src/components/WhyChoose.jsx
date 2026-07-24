@@ -1,11 +1,9 @@
 function WhyChoose() {
   return (
-    <section className="why">
-
-      <h2>Why Choose FlavorFusion?</h2>
+    <section id="about" className="why">
+      <h2 >Why Choose FlavorFusion?</h2>
 
       <div className="why-container">
-
         <div className="why-card">
           <h3>🍽️ Fresh Ingredients</h3>
           <p>Every dish is prepared using fresh and high-quality ingredients.</p>
@@ -20,9 +18,7 @@ function WhyChoose() {
           <h3>🚚 Fast Service</h3>
           <p>Quick service with a comfortable and family-friendly dining experience.</p>
         </div>
-
       </div>
-
     </section>
   );
 }

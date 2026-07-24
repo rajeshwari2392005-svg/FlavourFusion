@@ -1,10 +1,12 @@
+import biryani from "../assets/biryani.jpg";
+import dosa from "../assets/dosa.jpg";
 import meals from "../assets/meals.jpg";
 function Popular() {
 
   const foods = [
     {
       name: "Chicken Biryani",
-      image: "https://images.pexels.com/photos/12737656/pexels-photo-12737656.jpeg"
+      image: biryani,
     },
     {
       name: "South Indian Meals",
@@ -20,7 +22,7 @@ function Popular() {
     },
     {
       name: "Masala Dosa",
-      image: "https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg"
+      image: dosa
     },
     {
       name: "Chocolate Cake",

@@ -13,8 +13,7 @@ function Categories() {
     ];
 
     return (
-        <section className="categories">
-
+        <section id="categories" className="categories">
             <h2>Our Categories</h2>
 
             <div className="category-container">

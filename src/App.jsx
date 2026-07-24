@@ -1,6 +1,7 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Categories from "./components/Categories";
+import Menu from "./components/Menu";
 import Popular from "./components/Popular";
 import WhyChoose from "./components/WhyChoose";
 import Reviews from "./components/Reviews";
@@ -14,6 +15,7 @@ function App() {
       <Navbar />
       <Hero />
       <Categories />
+      <Menu/>
       <Popular />
       <WhyChoose />
       <Reviews />
